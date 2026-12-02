@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   environment {
-    SONAR_HOME = tool "sonarqube"
+    SONAR_HOME = tool "sonarqubce"
   }
 
   stages {
